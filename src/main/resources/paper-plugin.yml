@@ -1,0 +1,5 @@
+name: homes
+version: "0.1.0"
+api-version: "1.21"
+author: tzimom
+main: net.tzimom.homes.HomesPlugin

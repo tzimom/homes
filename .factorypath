@@ -1,0 +1,7 @@
+<factorypath>
+    <factorypathentry kind="EXTJAR" id="/Users/simon/.gradle/caches/modules-2/files-2.1/dev.jorel/commandapi-core/11.0.0/b2b7a621bdec0335fd63efd8db0bd51c1325bda0/commandapi-core-11.0.0.jar" enabled="true" runInBatchMode="false"/>
+    <factorypathentry kind="EXTJAR" id="/Users/simon/.gradle/caches/modules-2/files-2.1/dev.jorel/commandapi-bukkit-core/11.0.0/85b54914a9179b114085ffff3b1efd046acce8ce/commandapi-bukkit-core-11.0.0.jar" enabled="true" runInBatchMode="false"/>
+    <factorypathentry kind="EXTJAR" id="/Users/simon/.gradle/caches/modules-2/files-2.1/dev.jorel/commandapi-spigot-annotations/11.0.0/1d8242671844ee81076a59d679ee3bbc310ce93a/commandapi-spigot-annotations-11.0.0.jar" enabled="true" runInBatchMode="false"/>
+    <factorypathentry kind="EXTJAR" id="/Users/simon/.gradle/caches/modules-2/files-2.1/dev.jorel/commandapi-annotations/11.0.0/c298877c771bd10a5e81abb118e04cab2b184c49/commandapi-annotations-11.0.0.jar" enabled="true" runInBatchMode="false"/>
+    <factorypathentry kind="EXTJAR" id="/Users/simon/.gradle/caches/modules-2/files-2.1/dev.jorel/commandapi-spigot-core/11.0.0/cd0ee350f2303e22d69fb1d0c35548c676fcd9d7/commandapi-spigot-core-11.0.0.jar" enabled="true" runInBatchMode="false"/>
+</factorypath>
